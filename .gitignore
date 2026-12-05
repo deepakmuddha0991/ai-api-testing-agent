@@ -2,3 +2,5 @@
 .venv/
 __pycache__/
 report.json
+.idea/
+.DS_Store
